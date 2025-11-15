@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <title>Pooh Bear and Piglet Setting Out on an Adventure</title>
+  
+  <!-- Background elements -->
+  <!-- Ground -->
+  <line x1="0" y1="500" x2="800" y2="500" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- Sun -->
+  <circle cx="700" cy="80" r="40" stroke="#333" stroke-width="2" fill="none"/>
+  <line x1="700" y1="20" x2="700" y2="35" stroke="#333" stroke-width="2"/>
+  <line x1="700" y1="125" x2="700" y2="140" stroke="#333" stroke-width="2"/>
+  <line x1="640" y1="80" x2="655" y2="80" stroke="#333" stroke-width="2"/>
+  <line x1="745" y1="80" x2="760" y2="80" stroke="#333" stroke-width="2"/>
+  <line x1="655" y1="35" x2="665" y2="45" stroke="#333" stroke-width="2"/>
+  <line x1="735" y1="115" x2="745" y2="125" stroke="#333" stroke-width="2"/>
+  <line x1="655" y1="125" x2="665" y2="115" stroke="#333" stroke-width="2"/>
+  <line x1="735" y1="45" x2="745" y2="35" stroke="#333" stroke-width="2"/>
+  
+  <!-- Clouds -->
+  <path d="M 100 120 Q 90 110, 100 100 Q 110 90, 130 95 Q 150 90, 160 100 Q 170 110, 160 120 Z" 
+        stroke="#333" stroke-width="2" fill="none"/>
+  <path d="M 550 150 Q 540 140, 550 130 Q 560 120, 580 125 Q 600 120, 610 130 Q 620 140, 610 150 Z" 
+        stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- Path/trail ahead -->
+  <path d="M 400 500 Q 450 480, 500 460 Q 550 440, 600 420" 
+        stroke="#333" stroke-width="2" fill="none" stroke-dasharray="5,5"/>
+  
+  <!-- Trees in background -->
+  <line x1="650" y1="400" x2="650" y2="500" stroke="#333" stroke-width="2"/>
+  <circle cx="650" cy="380" r="30" stroke="#333" stroke-width="2" fill="none"/>
+  <circle cx="635" cy="365" r="20" stroke="#333" stroke-width="2" fill="none"/>
+  <circle cx="665" cy="365" r="20" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <line x1="150" y1="420" x2="150" y2="500" stroke="#333" stroke-width="2"/>
+  <circle cx="150" cy="400" r="25" stroke="#333" stroke-width="2" fill="none"/>
+  <circle cx="137" cy="387" r="17" stroke="#333" stroke-width="2" fill="none"/>
+  <circle cx="163" cy="387" r="17" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <!-- Pooh Bear -->
+  <g id="pooh" transform="translate(280, 280)">
+    <!-- Body -->
+    <ellipse cx="0" cy="50" rx="45" ry="55" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Head -->
+    <circle cx="0" cy="-10" r="40" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Ears -->
+    <circle cx="-28" cy="-35" r="12" stroke="#333" stroke-width="2.5" fill="none"/>
+    <circle cx="28" cy="-35" r="12" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Face features -->
+    <!-- Eyes -->
+    <circle cx="-12" cy="-15" r="3" fill="#333"/>
+    <circle cx="12" cy="-15" r="3" fill="#333"/>
+    
+    <!-- Nose -->
+    <ellipse cx="0" cy="0" rx="8" ry="6" stroke="#333" stroke-width="2" fill="none"/>
+    
+    <!-- Smile -->
+    <path d="M -10 5 Q 0 10, 10 5" stroke="#333" stroke-width="2" fill="none"/>
+    
+    <!-- Arms -->
+    <path d="M -40 30 Q -55 35, -50 50" stroke="#333" stroke-width="2.5" fill="none"/>
+    <path d="M 40 30 Q 55 35, 50 50" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Legs -->
+    <ellipse cx="-18" cy="95" rx="12" ry="18" stroke="#333" stroke-width="2.5" fill="none"/>
+    <ellipse cx="18" cy="95" rx="12" ry="18" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Honey pot (in hand) -->
+    <ellipse cx="-50" cy="55" rx="10" ry="12" stroke="#333" stroke-width="2" fill="none"/>
+    <line x1="-58" y1="55" x2="-42" y2="55" stroke="#333" stroke-width="2"/>
+    <text x="-56" y="53" font-family="Arial" font-size="10" fill="#333">H</text>
+  </g>
+  
+  <!-- Piglet -->
+  <g id="piglet" transform="translate(420, 320)">
+    <!-- Body (smaller than Pooh) -->
+    <ellipse cx="0" cy="35" rx="30" ry="40" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Head -->
+    <circle cx="0" cy="-5" r="28" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Ears (pointed) -->
+    <path d="M -18 -28 L -22 -38 L -12 -30 Z" stroke="#333" stroke-width="2.5" fill="none"/>
+    <path d="M 18 -28 L 22 -38 L 12 -30 Z" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Snout -->
+    <ellipse cx="0" cy="5" rx="10" ry="8" stroke="#333" stroke-width="2" fill="none"/>
+    <circle cx="-3" cy="5" r="2" fill="#333"/>
+    <circle cx="3" cy="5" r="2" fill="#333"/>
+    
+    <!-- Eyes -->
+    <circle cx="-10" cy="-8" r="2.5" fill="#333"/>
+    <circle cx="10" cy="-8" r="2.5" fill="#333"/>
+    
+    <!-- Smile -->
+    <path d="M -8 10 Q 0 13, 8 10" stroke="#333" stroke-width="1.5" fill="none"/>
+    
+    <!-- Arms -->
+    <path d="M -28 20 Q -38 25, -35 35" stroke="#333" stroke-width="2.5" fill="none"/>
+    <path d="M 28 20 Q 38 25, 35 35" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Legs -->
+    <ellipse cx="-12" cy="68" rx="8" ry="12" stroke="#333" stroke-width="2.5" fill="none"/>
+    <ellipse cx="12" cy="68" rx="8" ry="12" stroke="#333" stroke-width="2.5" fill="none"/>
+    
+    <!-- Tail (curly) -->
+    <path d="M 28 40 Q 35 38, 38 42 Q 40 45, 37 47" stroke="#333" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Walking stick for adventure -->
+  <line x1="240" y1="340" x2="230" y2="410" stroke="#333" stroke-width="3"/>
+  
+  <!-- Grass tufts -->
+  <path d="M 200 500 L 195 485 M 200 500 L 200 483 M 200 500 L 205 485" stroke="#333" stroke-width="1.5"/>
+  <path d="M 350 500 L 345 488 M 350 500 L 350 486 M 350 500 L 355 488" stroke="#333" stroke-width="1.5"/>
+  <path d="M 500 500 L 495 487 M 500 500 L 500 485 M 500 500 L 505 487" stroke="#333" stroke-width="1.5"/>
+  <path d="M 580 500 L 575 489 M 580 500 L 580 487 M 580 500 L 585 489" stroke="#333" stroke-width="1.5"/>
+  
+  <!-- Butterflies in the scene -->
+  <g id="butterfly1" transform="translate(480, 200)">
+    <path d="M -8 -5 Q -12 -8, -10 -12 Q -8 -15, -5 -12 Q -3 -10, -3 -7 Z" 
+          stroke="#333" stroke-width="1.5" fill="none"/>
+    <path d="M 8 -5 Q 12 -8, 10 -12 Q 8 -15, 5 -12 Q 3 -10, 3 -7 Z" 
+          stroke="#333" stroke-width="1.5" fill="none"/>
+    <path d="M -8 5 Q -12 8, -10 12 Q -8 15, -5 12 Q -3 10, -3 7 Z" 
+          stroke="#333" stroke-width="1.5" fill="none"/>
+    <path d="M 8 5 Q 12 8, 10 12 Q 8 15, 5 12 Q 3 10, 3 7 Z" 
+          stroke="#333" stroke-width="1.5" fill="none"/>
+    <line x1="0" y1="-5" x2="0" y2="5" stroke="#333" stroke-width="1.5"/>
+  </g>
+  
+  <!-- Title text -->
+  <text x="400" y="40" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle" font-weight="normal">
+    An Adventure Awaits
+  </text>
+</svg>
